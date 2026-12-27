@@ -1,5 +1,11 @@
 # Savannah Spoon Inn
 
+## 🌍 **LIVE SITE: [https://shamu620.github.io/Savannah_spoon_inn/](https://shamu620.github.io/Savannah_spoon_inn/)** 🍽️
+
+> 👆 **Click the link above to visit the website now!**
+
+---
+
 A three-page website for a fictional hotel and restaurant, **Savannah Spoon Inn**, built with plain HTML and CSS as a learning project. The restaurant's tagline is *"Where every plate tells a story."*
 
 The site presents an East African-inspired menu with flame-grilled meats, coastal seafood, vegetarian plates, Swahili classics and sweet endings.
